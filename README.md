@@ -527,3 +527,5 @@ self.addEventListener('fetch', e => {
     fetch(e.request).catch(() => caches.match(e.request))
   );
 });
+<img width="192" height="192" alt="icon-192" src="https://github.com/user-attachments/assets/46cc6a48-7d3f-4470-bc9f-3e44c878ebca" />
+<img width="512" height="512" alt="icon-512" src="https://github.com/user-attachments/assets/fa7b3068-90e7-43d8-a08d-699147a20342" />
